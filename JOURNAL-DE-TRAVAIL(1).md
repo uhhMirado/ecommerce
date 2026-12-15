@@ -21,8 +21,8 @@
 
 | N°  | Nom     | Prénom          | Numéro d'étudiant | E-mail                    | Identifiant Git (pseudo et e-mail des commits) |
 | --- | ------- | --------------- | ----------------- | ------------------------- | ---------------------------------------------- |
-| 1   | RATSITO | Oelirivo Mirado | 4892              | miradoratsito15@gmail.com |                                                |
-| 2   |         |                 |                   |                           |                                                |
+| 1   | RATSITO | Oelirivo Mirado | 4892              | miradoratsito15@gmail.com | uhhMirado miradoratsito15@gmail.com            |
+| 2   | RALISON | Mamitiana Kenza | 4646              | mamitianarls@gmail.com    | kenzarls mamitianarls@gmail.com                |
 
 > L'identifiant Git doit correspondre aux auteurs des commits (`git config user.name` et `git config user.email`). Chaque membre fait ses propres commits depuis son compte.
 
@@ -34,14 +34,14 @@ Une ligne par étape du sujet. Le statut prend l'une des valeurs : `à faire`, `
 
 | Étape | Tâche                                                             | Responsable principal | Aide apportée par | Statut | Commits (hash courts) |
 | ----- | ----------------------------------------------------------------- | --------------------- | ----------------- | ------ | --------------------- |
-| 0     | Installation FlightPHP, layout, header, footer, chemins `/assets` |                       |                   |        |                       |
-| 1     | Table `categorie`, menu issu de la base                           |                       |                   |        |                       |
-| 2     | Table `produit`, liste des produits d'une catégorie               |                       |                   |        |                       |
-| 3     | Fiche produit                                                     |                       |                   |        |                       |
-| 4     | Backoffice : ajout et liste                                       |                       |                   |        |                       |
-| 5     | Backoffice : modification                                         |                       |                   |        |                       |
-| 6     | Backoffice : suppression, photos multiples                        |                       |                   |        |                       |
-| 7     | CRUD catégorie, validations                                       |                       |                   |        |                       |
+| 0     | Installation FlightPHP, layout, header, footer, chemins `/assets` | Mirado                |                   | fait   |                       |
+| 1     | Table `categorie`, menu issu de la base                           | Kenza                 |                   |        |                       |
+| 2     | Table `produit`, liste des produits d'une catégorie               | Kenza                 |                   |        |                       |
+| 3     | Fiche produit                                                     | Mirado                |                   |        |                       |
+| 4     | Backoffice : ajout et liste                                       | Mirado                |                   |        |                       |
+| 5     | Backoffice : modification                                         | Kenza                 |                   |        |                       |
+| 6     | Backoffice : suppression, photos multiples                        | Mirado                |                   |        |                       |
+| 7     | CRUD catégorie, validations                                       | Kenza                 |                   |        |                       |
 
 ---
 
