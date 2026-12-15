@@ -1,3 +1,4 @@
+<<<<<<< Updated upstream
 <?php
 $prix = (float) $produit['prix'];
 ?>
@@ -19,6 +20,38 @@ $prix = (float) $produit['prix'];
                     <h4><?= htmlspecialchars($produit['nom']) ?></h4>
 
                     <span class="price">$<?= number_format($prix, 2) ?></span>
+=======
+<!-- ***** Page Heading Start ***** -->
+<div class="page-heading" id="top">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-12">
+                <div class="inner-content">
+                    <h2><?= htmlspecialchars($produit['nom']) ?></h2>
+                    <span>Fiche produit</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- ***** Page Heading End ***** -->
+
+<!-- ***** Product Area Starts ***** -->
+<section class="section" id="product">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8">
+                <div class="left-images">
+                    <img src="/assets/images/<?= htmlspecialchars($produit['photo']) ?>"
+                         alt="<?= htmlspecialchars($produit['nom']) ?>">
+                </div>
+            </div>
+
+            <div class="col-lg-4">
+                <div class="right-content">
+                    <h4><?= htmlspecialchars($produit['nom']) ?></h4>
+                    <span class="price">$<?= number_format((float) $produit['prix'], 2) ?></span>
+>>>>>>> Stashed changes
 
                     <ul class="stars">
                         <?php for ($i = 1; $i <= 5; $i++): ?>
@@ -26,6 +59,7 @@ $prix = (float) $produit['prix'];
                         <?php endfor; ?>
                     </ul>
 
+<<<<<<< Updated upstream
                     <p class="mt-3"><?= nl2br(htmlspecialchars($produit['description'] ?? '')) ?></p>
 
                     <div class="quantity-wrapper d-flex align-items-center gap-2 my-3">
@@ -67,5 +101,50 @@ $prix = (float) $produit['prix'];
             maj();
         });
         qte.addEventListener('input', maj);
+=======
+                    <span><?= nl2br(htmlspecialchars($produit['description'] ?? '')) ?></span>
+
+                    <div class="quantity-content">
+                        <div class="left-content">
+                            <h6>No. of Orders</h6>
+                        </div>
+                        <div class="right-content">
+                            <div class="quantity buttons_added">
+                                <input type="button" value="-" class="minus"><input type="number" step="1" min="1" name="quantity" id="qty" value="1" title="Qty" class="input-text qty text" size="4"><input type="button" value="+" class="plus">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="total">
+                        <h4 id="total" data-prix="<?= htmlspecialchars((string) $produit['prix']) ?>">
+                            Total: $<?= number_format((float) $produit['prix'], 2) ?>
+                        </h4>
+                        <div class="main-border-button"><a href="#">Add To Cart</a></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- ***** Product Area Ends ***** -->
+
+<script>
+    // Recalcule le total quand la quantité change
+    (function () {
+        var bloc = document.querySelector('#product .quantity');
+        var qty = document.getElementById('qty');
+        var total = document.getElementById('total');
+        var prix = parseFloat(total.dataset.prix);
+
+        function majTotal() {
+            var n = parseInt(qty.value, 10);
+            if (isNaN(n) || n < 1) n = 1;
+            total.textContent = 'Total: $' + (prix * n).toFixed(2);
+        }
+
+        // setTimeout : laisse quantity.js mettre à jour la valeur avant le calcul
+        bloc.addEventListener('click', function () { setTimeout(majTotal, 0); });
+        qty.addEventListener('input', majTotal);
+>>>>>>> Stashed changes
     })();
 </script>
