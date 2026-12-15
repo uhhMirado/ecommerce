@@ -12,3 +12,15 @@ function produits_par_categorie(int $idCategorie): array
     $stmt->execute([':cat' => $idCategorie]);
     return $stmt->fetchAll();
 }
+function fiche_produit(int $id): ?array
+{
+    $stmt = Flight::db()->prepare(
+        'SELECT p.id, p.nom, p.prix, p.description, p.note, p.photo,
+                p.categorie_id, c.nom AS categorie
+         FROM produit p
+         JOIN categorie c ON c.id = p.categorie_id
+         WHERE p.id = :id'
+    );
+    $stmt->execute([':id' => $id]);
+    return $stmt->fetch() ?: null;
+}

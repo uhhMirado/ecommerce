@@ -35,8 +35,8 @@ Une ligne par étape du sujet. Le statut prend l'une des valeurs : `à faire`, `
 | Étape | Tâche                                                             | Responsable principal | Aide apportée par | Statut | Commits (hash courts) |
 | ----- | ----------------------------------------------------------------- | --------------------- | ----------------- | ------ | --------------------- |
 | 0     | Installation FlightPHP, layout, header, footer, chemins `/assets` | Mirado                |                   | fait   |                       |
-| 1     | Table `categorie`, menu issu de la base                           | Mirado                |                   | fait   |                       |
-| 2     | Table `produit`, liste des produits d'une catégorie               | Kenza                 |                   |        |                       |
+| 1     | Table `categorie`, menu issu de la base                           | Kenza                 |                   | fait   |                       |
+| 2     | Table `produit`, liste des produits d'une catégorie               | Mirado                |                   | fait   |                       |
 | 3     | Fiche produit                                                     | Mirado                |                   |        |                       |
 | 4     | Backoffice : ajout et liste                                       | Mirado                |                   |        |                       |
 | 5     | Backoffice : modification                                         | Kenza                 |                   |        |                       |
