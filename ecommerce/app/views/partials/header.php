@@ -12,9 +12,11 @@
                     <!-- ***** Menu Start ***** -->
                     <ul class="nav">
                         <li class="scroll-to-section"><a href="/" class="active">Home</a></li>
-                        <li class="scroll-to-section"><a href="/">Men's</a></li>
-                        <li class="scroll-to-section"><a href="/">Women's</a></li>
-                        <li class="scroll-to-section"><a href="/">Kid's</a></li>
+                       <?php foreach ($categories as $cat): ?>
+                            <li class="scroll-to-section">
+                                <a href="/categorie/<?= (int) $cat['id'] ?>"><?= htmlspecialchars($cat['nom']) ?></a>
+                            </li>
+                        <?php endforeach; ?>
                         <li class="submenu">
                             <a href="javascript:;">Pages</a>
                             <ul>
