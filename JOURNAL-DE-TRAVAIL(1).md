@@ -32,16 +32,16 @@
 
 Une ligne par étape du sujet. Le statut prend l'une des valeurs : `à faire`, `en cours`, `terminé`, `non fait`.
 
-| Étape | Tâche                                                             | Responsable principal | Aide apportée par | Statut | Commits (hash courts) |
-| ----- | ----------------------------------------------------------------- | --------------------- | ----------------- | ------ | --------------------- |
-| 0     | Installation FlightPHP, layout, header, footer, chemins `/assets` | Mirado                |                   | fait   |                       |
-| 1     | Table `categorie`, menu issu de la base                           | Kenza                 |                   | fait   |                       |
-| 2     | Table `produit`, liste des produits d'une catégorie               | Mirado                |                   | fait   |                       |
-| 3     | Fiche produit                                                     | Mirado                |                   |        |                       |
-| 4     | Backoffice : ajout et liste                                       | Mirado                |                   |        |                       |
-| 5     | Backoffice : modification                                         | Kenza                 |                   |        |                       |
-| 6     | Backoffice : suppression, photos multiples                        | Mirado                |                   |        |                       |
-| 7     | CRUD catégorie, validations                                       | Kenza                 |                   |        |                       |
+| Étape | Tâche                                                             | Responsable principal | Aide apportée par | Statut   | Commits (hash courts) |
+| ----- | ----------------------------------------------------------------- | --------------------- | ----------------- | -------- | --------------------- |
+| 0     | Installation FlightPHP, layout, header, footer, chemins `/assets` | Mirado                |                   | fait     |                       |
+| 1     | Table `categorie`, menu issu de la base                           | Mirado                |                   | fait     |                       |
+| 2     | Table `produit`, liste des produits d'une catégorie               | kenza                 |                   | fait     |                       |
+| 3     | Fiche produit                                                     | kenza                 |                   | fait     |                       |
+| 4     | Backoffice : ajout et liste                                       | Mirado                |                   | en cours |                       |
+| 5     | Backoffice : modification                                         | Kenza                 |                   | en cours |                       |
+| 6     | Backoffice : suppression, photos multiples                        | Mirado                |                   | non fait |                       |
+| 7     | CRUD catégorie, validations                                       | Kenza                 |                   | non fait |                       |
 
 ---
 
@@ -163,25 +163,25 @@ git shortlog -sne --all
 
 | Étape | Terminé (oui, partiel, non) | Reste à faire ou limites connues |
 | ----- | --------------------------- | -------------------------------- |
-| 0     |                             |                                  |
-| 1     |                             |                                  |
-| 2     |                             |                                  |
-| 3     |                             |                                  |
-| 4     |                             |                                  |
-| 5     |                             |                                  |
-| 6     |                             |                                  |
-| 7     |                             |                                  |
+| 0     | OUI                         |                                  |
+| 1     | OUI                         |                                  |
+| 2     | OUI                         |                                  |
+| 3     | OUI                         |                                  |
+| 4     | partiel                     |                                  |
+| 5     | non                         |                                  |
+| 6     | non                         |                                  |
+| 7     | non                         |                                  |
 
 ---
 
 ## 8. Liste de contrôle avant rendu
 
-- [ ] Le dépôt est accessible à l'enseignant (public ou accès accordé)
-- [ ] Le lien du dépôt et le hash du dernier commit sont renseignés (section 1)
-- [ ] Tous les membres ont des commits à leur nom
-- [ ] Les messages de commit suivent le format `[etape-N] description courte`
-- [ ] Le fichier `sql/schema.sql` crée la base et insère des données de test
-- [ ] Le projet démarre avec `composer install` puis `php -S localhost:8000 -t public`
+- [x] Le dépôt est accessible à l'enseignant (public ou accès accordé)
+- [x] Le lien du dépôt et le hash du dernier commit sont renseignés (section 1)
+- [x] Tous les membres ont des commits à leur nom
+- [] Les messages de commit suivent le format `[etape-N] description courte`
+- [x] Le fichier `sql/schema.sql` crée la base et insère des données de test
+- [x] Le projet démarre avec `composer install` puis `php -S localhost:8000 -t public`
 - [ ] Les sections 2, 3, 4 et 6 sont remplies
 - [ ] Chaque prompt IA figure dans la section 4, avec son auteur
-- [ ] Les lignes d'exemple ont été supprimées
+- [] Les lignes d'exemple ont été supprimées
