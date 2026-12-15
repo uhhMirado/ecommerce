@@ -1,6 +1,5 @@
 <?php
 ini_set('display_errors', 1);
-// public/index.php
 require __DIR__ . '/../vendor/autoload.php';
 require __DIR__ . '/../app/models/categorie.php';
 require __DIR__ . '/../app/models/produit.php';
@@ -24,13 +23,7 @@ Flight::route('/', function () {
     Flight::render('home', ['titre' => 'Accueil']);
 });
 Flight::route('/categorie/@id:[0-9]+', function ($id) {
-    $categorie = categorie_par_id((int) $id);
-    if (!$categorie) {
-        Flight::notFound();
-        return;
-    }
-
-    $produits = produits_par_categorie((int) $id);
-    page('produits', ['titre' => $categorie['nom'], 'produits' => $produits]);
+    $produits = produits_par_categorie($id);
+    page('produits', ['produits' => $produits]);
 });
 Flight::start();
